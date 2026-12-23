@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/NOTICE.md
+!/LICENSE
+!/package.json
+!/package-lock.json
+!/src/
+!/src/*.js
+!/src/official.json
+!/materialscript/
+!/materialscript/mcp_loop_gui.pl
+!/materialscript/start_mcp_loop.bat
+!/tests/
+!/tests/offline.mjs

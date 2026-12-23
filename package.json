@@ -1,0 +1,36 @@
+{
+  "name": "ms-mcp",
+  "version": "0.2.0-community.1",
+  "description": "External MCP server for controlling BIOVIA Materials Studio through MaterialsScript.",
+  "type": "module",
+  "bin": {
+    "ms-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/index.js",
+    "test": "node ./tests/offline.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "materials-studio",
+    "materialsscript",
+    "castep",
+    "dmol3",
+    "forcite"
+  ],
+  "author": "shengh_he",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {},
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yorunohako/MS-MCP.git"
+  },
+  "contributors": [
+    "yorunohako"
+  ]
+}
